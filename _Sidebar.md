@@ -10,6 +10,7 @@
  * [[Textures|Texture Configuration]]
 * [[Mod Integration]]
 * [[Developer Guides]]
+ * [[Forge Events]]
  * [[Custom Seeds]]
  * [[Custom Effects]]
  * [[Custom Requirements]]
