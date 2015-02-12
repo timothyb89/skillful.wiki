@@ -32,19 +32,46 @@ This skill is a simple "digging" skill that will increase when the player breaks
 
 #### Scaling Types
 Level scaling be complicated, so Skillful allows this to be fully customized. By default, there are 3 methods of level scaling defined (though more can be added by third-party mod developers!)
- * Fixed: XP-per-level is fixed at a defined value
- * Linear: XP-per-level scales linearly, following a `y = m* (level) + b` equation
+ * Fixed
+ * Linear: XP-per-level 
  * Exponential: XP-per-level scales exponentially, following a `y = b + (value)^(level)` equation
 
 These are defined in more detail below.
 
 ##### Fixed Scaling
+With fixed scaling, the XP-per-level is always fixed at a defined value, and the player's current skill level does not factor in at all into the XP calculation. You can create a fixed scaling strategy with the following:
+```yaml
+!fixed
+value: 10
+```
 
+The `value` property is the number of experience points that must be gained to move to the next level. Here it is always 10, whether the skill is at level 0 or level 100.
 
 ##### Linear Scaling
+Linear scaling causes the XP-per-level to scale linearly, using the following equation:
 
+    xp = base + (multiplier * level)
+
+The configurable properties are as follows:
+ * `base`: the initial starting XP at level zero
+ * `multiplier`: the amount of added XP required per level
 
 ##### Exponential Scaling
+Exponential scaling causes the XP-per-level to scale exponentially, using the following equation:
+
+    xp = base + level * (value * level)
+
+The configurable properties are:
+ * `base`: the initial starting XP at level zero
+ * `value`: the base value of the exponent, similar to an interest rate
+
+#### Seeds
+Seeds are events that add to the accumulated experience of a skill. For a list of these events, see the [[List of Seeds]].
+
+You may also set a value for these events to make some events count as more (or less) experience, or to make particular events take away an amount of (negative) experience.
+
+#### Requirements
+Requirements are conditions that must be met to allow a skill to increase. They are `!tag` blocks and optionally accept configuration parameters of their own. For a list of all implemented requirements, see the [[List of Requirements]].
 
 Skill Packs
 -----------
