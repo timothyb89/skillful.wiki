@@ -113,4 +113,4 @@ If desired, third-party mod developers may create their own modified skill defin
 
 That said, if you would like to use a custom skill class, you can specify it with a double-exclamation tag along with the full skill class at the beginning of a skill block, for example `!!org.somedev.somemod.CustomSkillDefinition``.
 
-Note that it is up to the mod developer to full test and implement their own [SkillDefinition](http://skillful.asrex.net/javadoc/latest/net/asrex/skillful/skill/SkillDefinition.html) and [Skill](http://skillful.asrex.net/javadoc/latest/net/asrex/skillful/skill/Skill.html) classes.
+Note that it is up to the mod developer to fully test and implement their own [SkillDefinition](http://skillful.asrex.net/javadoc/latest/net/asrex/skillful/skill/SkillDefinition.html) and [Skill](http://skillful.asrex.net/javadoc/latest/net/asrex/skillful/skill/Skill.html) classes.
