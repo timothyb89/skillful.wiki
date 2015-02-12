@@ -3,6 +3,7 @@
 * [[Concepts]]
  * [[List of Seeds]]
  * [[List of Effects]]
+ * [[List of Requirements]]
 * [[Configuration]]
  * [[Skills|Skill Configuration]]
  * [[Perks|Perk Configuration]]
