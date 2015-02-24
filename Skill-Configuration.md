@@ -105,6 +105,18 @@ packs:
 
 Keep in mind that you will not be able to specify any configuration options when you use this meta-pack. 
 
+Includes
+--------
+If desired, you may include additional configuration Skill configuration files from within the main `skills.yml`. To do so, add a new root block containing a list of string files paths, relative to the `skillful` config directory:
+
+```yaml
+includes:
+    - another-skills.yml
+    - some_directory/more-skills.yml
+```
+
+You can include any number of additional skill configuration files in this manner, and all files follow the exact same syntax as the main file and can, for example, include even more files themselves.
+
 Advanced Topics
 ---------------
 
