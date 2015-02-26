@@ -9,6 +9,7 @@
  * [[Perks|Perk Configuration]]
  * [[UI|UI Configuration]]
  * [[Textures|Texture Configuration]]
+ * [[Example|Example Configuration]]
 * [[Mod Integration]]
 * [[Developer Guides]]
  * [[Forge Events]]
