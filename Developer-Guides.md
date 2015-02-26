@@ -34,6 +34,15 @@ Performing a `./gradlew clean build` on your mod should then ensure Skillful is 
 
 Keep in mind that directly instantiating any Skillful classes (rather than simply providing effect and requirement classes for users to reference from configuration files) will introduce a hard dependency on Skillful and will result in game crashes if Skillful isn't installed along with your mod. Consider splitting your Skillful integration into a separate mod if at all possible. For a working example, see the mods found under the [`contrib/` directory](https://github.com/timothyb89/skillful/tree/master/contrib) which all use this strategy.
 
+### Updating
+
+To update to the latest Skillful code, download the latest version from Git and reinstall it:
+
+    git pull
+    ./gradlew clean install
+
+Future builds of your own mod should immediately start using the latest version, though you may need to reload the project in your IDE for it to register any new classes or symbols.
+
 General Usage
 -------------
 To build against Skillful directly, you can simply download the latest `deobf` jar from the [Releases page](https://github.com/timothyb89/skillful/releases). Add the jar into your build path, and you should be in the clear.
